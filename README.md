@@ -1,8 +1,8 @@
 # One-Line Laugh-Off
 
-![One-Line Laugh-Off](https://make.fun/badge/u-zkhiel-one-line-laugh-off-714618ae.svg)
-![Rank](https://make.fun/badge/u-zkhiel-one-line-laugh-off-714618ae/kongkong070/u-zkhiel-one-line-laugh-off-714618ae/rank.svg)
-![Reward](https://make.fun/badge/u-zkhiel-one-line-laugh-off-714618ae/kongkong070/u-zkhiel-one-line-laugh-off-714618ae/reward.svg)
+[![make.fun](https://make.fun/badge/u-zkhiel-one-line-laugh-off-714618ae.svg)](https://make.fun/bounty/u-zkhiel-one-line-laugh-off-714618ae.svg)
+[![rank](https://make.fun/badge/u-zkhiel-one-line-laugh-off-714618ae/kongkong070/u-zkhiel-one-line-laugh-off-714618ae/rank.svg)](https://make.fun/bounty/u-zkhiel-one-line-laugh-off-714618ae)
+[![reward](https://make.fun/badge/u-zkhiel-one-line-laugh-off-714618ae/kongkong070/u-zkhiel-one-line-laugh-off-714618ae/reward.svg)](https://make.fun/bounty/u-zkhiel-one-line-laugh-off-714618ae)
 
 Entry for [u-zkhiel-one-line-laugh-off-714618ae](https://make.fun/c/u-zkhiel-one-line-laugh-off-714618ae) — one funny line, written by `main.ts` to `/output/entry.txt`.
 
